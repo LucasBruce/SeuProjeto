@@ -3,29 +3,27 @@ using SeuProjeto.Infrastructure;
 
 var builder = WebApplication.CreateBuilder(args);
 
-// Add services to the container.
-// Learn more about configuring Swagger/OpenAPI at https://aka.ms/aspnetcore/swashbuckle
 builder.Services.AddEndpointsApiExplorer();
-builder.Services.AddSwaggerGen();
+builder.Services.AddSwaggerGen(_ => { });
+builder.Services.AddControllers();
 builder.Services.AddCoreServices();
 builder.Services.AddInfrastructureServices();
 
 var app = builder.Build();
 
-// Configure the HTTP request pipeline.
 if (app.Environment.IsDevelopment())
 {
     app.UseSwagger();
-    app.UseSwaggerUI();
+    app.UseSwaggerUI(options =>
+    {
+        options.SwaggerEndpoint("/swagger/v1/swagger.json", "SeuProjeto.Api v1");
+    });
 }
 
-app.UseHttpsRedirection();
+app.MapControllers();
 
-app.MapGet("/produtos", (SeuProjeto.Core.IProdutoRepository repo) =>
-{
-    return repo.GetProdutos();
-})
-.WithName("GetProdutos")
-.WithOpenApi();
+app.MapGet("/produtos", (IProdutoRepository repo) => repo.GetProdutos())
+    .WithName("GetProdutos")
+    .WithOpenApi();
 
 app.Run();
