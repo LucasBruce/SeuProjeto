@@ -1,0 +1,15 @@
+/home/lucas/SeuProjeto/SeuProjeto.Infrastructure/obj/Debug/net8.0/SeuProjeto.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+/home/lucas/SeuProjeto/SeuProjeto.Infrastructure/obj/Debug/net8.0/SeuProjeto.Infrastructure.AssemblyInfoInputs.cache
+/home/lucas/SeuProjeto/SeuProjeto.Infrastructure/obj/Debug/net8.0/SeuProjeto.Infrastructure.AssemblyInfo.cs
+/home/lucas/SeuProjeto/SeuProjeto.Infrastructure/obj/Debug/net8.0/SeuProjeto.Infrastructure.csproj.CoreCompileInputs.cache
+/home/lucas/SeuProjeto/SeuProjeto.Infrastructure/bin/Debug/net8.0/SeuProjeto.Infrastructure.deps.json
+/home/lucas/SeuProjeto/SeuProjeto.Infrastructure/bin/Debug/net8.0/SeuProjeto.Infrastructure.dll
+/home/lucas/SeuProjeto/SeuProjeto.Infrastructure/bin/Debug/net8.0/SeuProjeto.Infrastructure.pdb
+/home/lucas/SeuProjeto/SeuProjeto.Infrastructure/bin/Debug/net8.0/SeuProjeto.Core.dll
+/home/lucas/SeuProjeto/SeuProjeto.Infrastructure/bin/Debug/net8.0/SeuProjeto.Core.pdb
+/home/lucas/SeuProjeto/SeuProjeto.Infrastructure/obj/Debug/net8.0/SeuProjeto.Infrastructure.csproj.AssemblyReference.cache
+/home/lucas/SeuProjeto/SeuProjeto.Infrastructure/obj/Debug/net8.0/SeuProje.DDE8FB19.Up2Date
+/home/lucas/SeuProjeto/SeuProjeto.Infrastructure/obj/Debug/net8.0/SeuProjeto.Infrastructure.dll
+/home/lucas/SeuProjeto/SeuProjeto.Infrastructure/obj/Debug/net8.0/refint/SeuProjeto.Infrastructure.dll
+/home/lucas/SeuProjeto/SeuProjeto.Infrastructure/obj/Debug/net8.0/SeuProjeto.Infrastructure.pdb
+/home/lucas/SeuProjeto/SeuProjeto.Infrastructure/obj/Debug/net8.0/ref/SeuProjeto.Infrastructure.dll
