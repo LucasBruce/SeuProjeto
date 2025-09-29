@@ -1,6 +1,8 @@
+using System.Collections.Generic;
+
 namespace SeuProjeto.Core;
 
 public interface IProdutoRepository
 {
-    IEnumerable<string> GetProdutos();
+    IEnumerable<Produto> GetProdutos();
 }
